@@ -1,0 +1,15 @@
+{
+    "name": "admin/clean-arch-test-php",
+    "autoload": {
+        "psr-4": {
+            "Admin\\CleanArchTestPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "KhuiShing0101",
+            "email": "code4life.escr@gmail.com"
+        }
+    ],
+    "require": {}
+}
