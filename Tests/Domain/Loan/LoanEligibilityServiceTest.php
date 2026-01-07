@@ -23,7 +23,7 @@ class LoanEligibilityServiceTest extends TestCase
     public function testUserCanBorrowWhenAllConditionsMet(): void
     {
         $user = new User(
-            new UserId('user-123'),
+            UserId::fromString('12345678'),
             'John Doe',
             new Email('john@example.com'),
             0,
@@ -43,7 +43,7 @@ class LoanEligibilityServiceTest extends TestCase
     public function testUserCannotBorrowWhenMaxLoansReached(): void
     {
         $user = new User(
-            new UserId('user-123'),
+            UserId::fromString('12345678'),
             'John Doe',
             new Email('john@example.com'),
             5,

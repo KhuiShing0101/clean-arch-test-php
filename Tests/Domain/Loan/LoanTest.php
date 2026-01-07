@@ -16,7 +16,7 @@ class LoanTest extends TestCase
 
         $loan = new Loan(
             new LoanId('loan-123'),
-            new UserId('user-456'),
+            UserId::fromString('12345678'),
             new BookId('book-789'),
             $borrowedAt
         );
@@ -32,7 +32,7 @@ class LoanTest extends TestCase
 
         $loan = new Loan(
             new LoanId('loan-123'),
-            new UserId('user-456'),
+            UserId::fromString('12345678'),
             new BookId('book-789'),
             $borrowedAt
         );
@@ -44,7 +44,7 @@ class LoanTest extends TestCase
     {
         $loan = new Loan(
             new LoanId('loan-123'),
-            new UserId('user-456'),
+            UserId::fromString('12345678'),
             new BookId('book-789')
         );
 

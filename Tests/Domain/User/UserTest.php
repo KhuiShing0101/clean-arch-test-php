@@ -12,14 +12,14 @@ class UserTest extends TestCase
     public function testCanCreateValidUser(): void
     {
         $user = new User(
-            new UserId('user-123'),
+            UserId::fromString('12345678'),
             'John Doe',
             new Email('john@example.com'),
             0,
             false
         );
 
-        $this->assertEquals('user-123', $user->getId()->getValue());
+        $this->assertEquals('12345678', $user->getId()->getValue());
         $this->assertEquals('John Doe', $user->getName());
         $this->assertEquals('john@example.com', $user->getEmail()->getValue());
     }
@@ -27,7 +27,7 @@ class UserTest extends TestCase
     public function testCannotBorrowMoreWhenMaxLoansReached(): void
     {
         $user = new User(
-            new UserId('user-123'),
+            UserId::fromString('12345678'),
             'John Doe',
             new Email('john@example.com'),
             5,
@@ -40,7 +40,7 @@ class UserTest extends TestCase
     public function testCanBorrowMoreWhenUnderLimit(): void
     {
         $user = new User(
-            new UserId('user-123'),
+            UserId::fromString('12345678'),
             'John Doe',
             new Email('john@example.com'),
             2,
